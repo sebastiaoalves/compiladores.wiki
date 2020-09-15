@@ -1,0 +1,5 @@
+Programa capaz de gerar código executável através de uma linguagem de programação específica. Ele é capaz de traduzir sentenças de uma tabela pre-programada e de reconhecer erros como sintaxe e de semântica.
+Funciona em suma como um tradutor capaz de ler linhas de códigos voltadas para linguagem humana, e diversas outras dependências que possam ter sido acionadas, em um arquivo que tem a capacidade de ser executado em uma máquina que suporte o tipo de arquivo final. 
+Compiladores são tão numerosos quanto linguagens de programação, e também são distintos sua forma de operação. Como por exemplo o compilador da linguagem Java (javac) que precisa fazer duas passagens de compilação: A Primeira pra bytecode, para ser executado na JVM(Java Virtual Machine), e depois para código de maquina, o que é feito na JVM.
+
+Créditos: Cleyton Carlos
