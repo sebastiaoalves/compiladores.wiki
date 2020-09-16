@@ -8,4 +8,4 @@ imediatamente, onde no compilador esse processo pode demorar horas, ou até dias
 contrapartida , isso torna os programas mais lentos, por ser necessário traduzir e executar
 linha por linha.
 
-Créditos: Sadrak Santiago Morais
+**Créditos: Sadrak Santiago Morais**
