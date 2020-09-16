@@ -10,4 +10,4 @@ pré-determinada.
 Exemplos de compiladores: VisualG, Devcpp, NetBEans, VisualC# e etc.
 
 
-Créditos: Sadrak Santiago Morais 
+**Créditos: Sadrak Santiago Morais **
