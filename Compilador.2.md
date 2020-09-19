@@ -7,7 +7,6 @@ ela traduzida(Binário) para o nativo do país (Computador). O Usuário precisa 
 comandos a partir de uma linguagem compilada que determinado compilado reconheça, o
 resultado dos comandos é um arquivo final executável escrito nessa linguagem
 pré-determinada.
-Exemplos de compiladores: VisualG, Devcpp, NetBEans, VisualC# e etc.
 
 
 **Créditos: Sadrak Santiago Morais **
