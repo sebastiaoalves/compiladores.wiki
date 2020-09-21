@@ -1,3 +1,3 @@
 Paralelismo é a semelhança, correspondência entre duas coisas. Na computação usamos o paralelismo na arquiteturas de computadores, onde comumente é usado o termo “processamento paralelo”, na qual consiste em dois ou mais núcleos executando um conjunto de instruções de forma paralela, para assim aumentar a velocidade de processamento deste. Esse recurso surgiu com o objetivo de aumentar o desempenho dos computadores e devido ao ao fato de que, a limitação de um único processador não poder aumentar indefinidamente seus recursos computacionais.
 
-**André Luiz - Ativ.1**
+**André Luiz - (Ativ.1)**
