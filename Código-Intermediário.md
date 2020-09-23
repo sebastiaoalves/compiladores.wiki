@@ -1,0 +1,3 @@
+O código intermediário é utilizado em alguns compiladores, após as etapas de análise sintática e semântica, e é gerado a partir do código fonte, sendo uma representação intermediária entre uma linguagem de alto nível e a linguagem assembly, como um programa para máquina abstrata. O código intermediário deve representar de forma independente do processador para o qual o programa será gerado, todas as expressões do programa original, o que leva aos dois aspectos importantes que essa representação deve ter, que são: ser fácil de produzir e fácil de traduzir no programa alvo.
+
+Créditos: Claudionor Amâncio
