@@ -4,7 +4,7 @@ Um exemplo prática e simples é o nosso **Alfabeto latino**, constituído por e
 
 `A, B, C, D, E, F, G, H, I, J, K, ..., Z`.
 
-Que com eles podemos formar distintas linguagens, a exemplo do **Português** e o **Inglês**, cada qual com os seus conjuntos de cadeias de símbolos presentes dentro do Alfabeto latino, a exemplo, de cada linguagem respectivamente:
+Que com eles podemos formar distintas linguagens, como o **Português** e o **Inglês**, cada qual com os seus conjuntos de cadeias de símbolos presentes dentro do Alfabeto latino. Exemplos de cadeias de cada linguagem, respectivamente:
 
 `Ciência da Computação`,
 `Computer Science`.
