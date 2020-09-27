@@ -1,0 +1,3 @@
+O par formado pelo analisador léxico e o parser. O primeiro tem a função de gerar os tokens, que ficam armazenados em um buffer até serem consumidos pelo parser. A interação entre os dois é determinada pelo tamanho do buffer: se ele estiver cheio, o analisador léxico não poderá prosseguir; se estiver vazio, quem não prossegue é o parser. Comumente, o buffer armazena apenas um token. Desse modo, o analisador léxico pode ser um procedimento chamado pelo parser.
+
+Créditos: Antonio Vicente
