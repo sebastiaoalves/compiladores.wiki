@@ -1,3 +1,4 @@
 Uma linguagem de programação pode ter uma **Tipagem Estática**, onde sua checagem ocorre em tempo de compilação, não permitindo ao desenvolvedor alterar o tipo da variável depois de declarada, ou uma **Tipagem Dinâmica**, que a checagem ocorre em tempo de execução, permitindo a linguagem de programação escolher o tipo de dado de acordo com o valor atribuído à variável em tempo de execução dinamicamente. Podendo também a linguagem possuir uma **Tipagem Fraca** ou **Tipagem Forte**, sendo respectivamente, característica da linguagem de realizar conversões automaticamente entre tipos diferentes de dados, ou não realizarem conversões automaticamente.
 
+Complemento ao termo do colega Antônio Vicente.
 Créditos: Claudionor Amâncio
