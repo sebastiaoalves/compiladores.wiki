@@ -1,0 +1,3 @@
+Antes de falar sobre Escopo estático é importante saber que **Escopo** é o conjunto de expressões em que uma variável é visível, e as regras de escopo de uma linguagens de programação determinam como uma ocorrência particular de um nome é associado a uma variável. O **Escopo Estático**, também conhecido como **Escopo Léxico**, é um método para associar nomes a variáveis não locais, podendo ser determinado em tempo de compilação.
+
+Créditos: Claudionor Amâncio
