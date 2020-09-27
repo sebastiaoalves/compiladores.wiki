@@ -1,1 +1,3 @@
 A fase de otimização de código tenta melhorar o código intermediário de modo que o código de máquina resultante gaste menos tempo de execução, ocupe menos espaço ou as duas coisas. Esse processo é atingido por meio de transformações chamadas otimizações, realizadas por compiladores otimizantes. Por exemplo, se o seu código tem uma função de apenas uma linha,  na otimização de código, essa função pode ser excluída e substituída pelo seu conteúdo nos locais em que ela foi chamada.
+
+Créditos: Antonio Vicente
