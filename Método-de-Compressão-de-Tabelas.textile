@@ -1,0 +1,13 @@
+Se um AFD é usado para auxiliar a implementação de um analisador léxico, é desejável uma representação eficiente da função de transição. Existe uma implementação que combina o rápido acesso da representação em array com a compactação das estruturas de listas.
+
+São usados quatro arrays indexados por número de estados, onde o array _base_ é usado para determinar a localização-base das entradas de cada estado armazenado nos arrays _próximo_ e _checagem_, e o array _default_ é usado para determinar uma localização base alternativa no caso da localização base corrente ser inválida.
+
+Exemplo:
+
+**procedimento** _próximo_estado_ (s,a);
+      **se** _checagem_ [base[s] + a] = s **então**
+           **retornar** _próximo_ [base[s] + a]
+      **senão**
+           **retornar** _próximo_estado_ (default[s], a)
+
+**Davi Oliveira Rebouças**
